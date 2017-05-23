@@ -1,7 +1,7 @@
----Welcome to the vboxtools wiki!---
+= Welcome to the vboxtools wiki!
 
 Posted just in time for redundancy as Ubuntu moves to systemd.
 
 This program is an LSB compliant init script to run vbox shared folder mounts.
 
-It uses a rigid naming convention.
+It uses a rigid naming convention, for more see the READ.md file
