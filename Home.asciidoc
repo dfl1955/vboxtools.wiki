@@ -1,7 +1,9 @@
 = Welcome to the vboxtools wiki!
 
-Posted just in time for redundancy as Ubuntu moves to systemd. This tool set consists of one program/script.
+Originally posted just in time for redundancy as Ubuntu moves to systemd. This tool set consists of several scripts to manage the installation of shared drives from host to guest. 
 
-It is an LSB compliant init script to run vbox shared folder mounts.
+mountcommon is an LSB compliant init script to run vbox shared folder mounts. It uses a rigid naming convention, for more see the READ.md file. There are a series of versions of this as the vbox technology improved
 
-It uses a rigid naming convention, for more see the READ.md file.
+It also contains a script to install solaris additions into a guest, and a program called extendpath to add the vbox binary folder to a bash/wsl path. 
+
+Dave 15 Aug 2025
