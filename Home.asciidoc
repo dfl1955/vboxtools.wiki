@@ -6,4 +6,6 @@ mountcommon is an LSB compliant init script to run vbox shared folder mounts. It
 
 It also contains a script to install solaris additions into a guest, and a program called extendpath to add the vbox binary folder to a bash/wsl path. 
 
+See the subpages
+
 Dave 15 Aug 2025
